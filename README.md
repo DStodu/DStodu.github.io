@@ -1,6 +1,6 @@
 # dstodu.github.io
 
-The website for Inkloop (Google Play: `com.inkloop.game`), served by GitHub Pages at
+The website for Pageloop (Google Play: `com.pageloop.game`), served by GitHub Pages at
 https://dstodu.github.io/
 
 - `index.html`: the landing page
